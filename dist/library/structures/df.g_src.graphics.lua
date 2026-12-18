@@ -899,6 +899,7 @@ function df.graphic_viewportst:new() end
 -- Skipped: InterfaceButtonMainType (referenced from interaction.h and material.h)
 -- Unused: InterfaceButtonSmallType
 -- Unused: InterfaceButtonAssignTradeType
+-- Unused: InterfaceButtonAssignDisplayType
 -- Unused: InterfaceButtonBuildingInfoType
 -- Unused: InterfaceButtonLargeUnitSheetType
 -- Unused: InterfaceButtonPetsLivestockType
@@ -1090,7 +1091,8 @@ function df.graphic_viewportst:new() end
 ---@field texpos_building_jobs_quota number[][]
 ---@field texpos_building_jobs_remove_worker number[][]
 ---@field texpos_button_assign_trade number[][][]
----@field texpos_button_building_info number[][][] INTERFACE_BUTTON_ASSIGN_TRADENUM
+---@field texpos_button_assign_display number[][][] INTERFACE_BUTTON_ASSIGN_TRADENUM
+---@field texpos_button_building_info number[][][] INTERFACE_BUTTON_ASSIGN_DISPLAYNUM
 ---@field texpos_button_building_sheet number[][][] INTERFACE_BUTTON_BUILDING_INFONUM
 ---@field texpos_button_unit_sheet number[][][] INTERFACE_BUTTON_BUILDING_SHEETNUM
 ---@field texpos_button_large_unit_sheet number[][][] INTERFACE_BUTTON_UNIT_SHEETNUM

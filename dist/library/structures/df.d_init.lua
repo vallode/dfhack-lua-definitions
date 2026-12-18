@@ -250,7 +250,7 @@ function df.d_init_dwarfst.T_store_dist:new() end
 ---@alias df.d_init_flags4
 ---| 0 # TEMPERATURE
 ---| 1 # WEATHER
----| 2 # UNUSED_01_03
+---| 2 # ANNOUNCEMENTS_OLDEST_FIRST
 ---| 3 # UNUSED_01_04
 ---| 4 # UNUSED_01_05
 ---| 5 # UNUSED_01_06
@@ -275,8 +275,8 @@ function df.d_init_dwarfst.T_store_dist:new() end
 ---@field [0] "TEMPERATURE" bay12: InitFeatureFlagType
 ---@field WEATHER 1
 ---@field [1] "WEATHER"
----@field UNUSED_01_03 2
----@field [2] "UNUSED_01_03"
+---@field ANNOUNCEMENTS_OLDEST_FIRST 2
+---@field [2] "ANNOUNCEMENTS_OLDEST_FIRST"
 ---@field UNUSED_01_04 3
 ---@field [3] "UNUSED_01_04"
 ---@field UNUSED_01_05 4

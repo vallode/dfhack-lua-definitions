@@ -18,6 +18,7 @@
 ---| 13 # CUSTOM_BUILD
 ---| 14 # FORCE_JOB_WIDTH
 ---| 15 # ACTIVATE_ON_CURSOR
+---| 16 # BURROWS
 
 ---@class identity.unit_list_options: DFEnumType
 ---@field NONE 0 bay12: unit_list_options
@@ -52,6 +53,8 @@
 ---@field [14] "FORCE_JOB_WIDTH"
 ---@field ACTIVATE_ON_CURSOR 15
 ---@field [15] "ACTIVATE_ON_CURSOR"
+---@field BURROWS 16
+---@field [16] "BURROWS"
 df.unit_list_options = {}
 
 ---@class df.unit_list_flag: DFBitfield

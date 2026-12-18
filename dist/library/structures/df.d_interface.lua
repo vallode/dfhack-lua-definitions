@@ -5266,6 +5266,7 @@ df.work_order_condition_change_type = {}
 ---@field entering_logic_number boolean
 ---@field logic_number_str string
 ---@field entering_logic_wqc df.manager_order_condition_item
+---@field building_id number References: `df.building`
 
 ---@class identity.work_orders_conditions_interfacest: DFCompoundType
 ---@field _kind 'struct-type'

@@ -4176,6 +4176,7 @@ df.misc_trait_type.attrs = {}
 ---| 14 # TargetClimbing
 ---| 15 # TargetSharesLocation
 ---| 16 # TargetLocationInaccessible
+---| 17 # TargetTooFarAway
 
 ---@class identity.charge_restrict_type: DFEnumType
 ---@field None -1 bay12: ChargeRestrictType
@@ -4214,6 +4215,8 @@ df.misc_trait_type.attrs = {}
 ---@field [15] "TargetSharesLocation"
 ---@field TargetLocationInaccessible 16
 ---@field [16] "TargetLocationInaccessible"
+---@field TargetTooFarAway 17
+---@field [17] "TargetTooFarAway"
 df.charge_restrict_type = {}
 
 ---@alias df.reputation_type
